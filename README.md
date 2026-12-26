@@ -31,6 +31,14 @@ One library with 14,295 courses and textbooks from many platforms, 12,631 of the
 
 ![Courses about robotics](assets/results.png)
 
+## In this repository
+
+| Folder | What is inside |
+|---|---|
+| [code](code/) | The app |
+| [tests](tests/) | The automatic tests |
+| [assets](assets/) | The pictures |
+
 ## Built on
 
 This project stands on open work. Thank you to the people who made it.
@@ -49,9 +57,8 @@ The idea, the design and the rest of the code are mine.
 To run the tests yourself:
 
 ```
-cd code
 pip install pytest
-pytest
+pytest tests
 node --test
 ```
 
@@ -86,7 +93,7 @@ python collect.py
 | `code/collect.py` | collects the courses |
 | `code/data.js` | the collected courses |
 | `code/data/more.json` | platforms and courses, chosen by hand |
-| `code/tests/` | tests |
+| `tests/` | tests |
 
 </details>
 

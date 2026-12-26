@@ -1,4 +1,4 @@
-const test = require("node:test"), assert = require("node:assert"), Search = require("../search.js");
+const test = require("node:test"), assert = require("node:assert"), Search = require("../code/search.js");
 const c = (t, more = {}) => ({ t, u: "https://example.org/" + t, p: "MIT", s: "", l: "en", c: "free", o: ["Engineering"], ...more });
 const names = (list) => list.map((x) => x.t);
 

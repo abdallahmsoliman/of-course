@@ -19,7 +19,7 @@ jobs:
         with:
           node-version: "22"
       - run: pip install pytest
-      - run: pytest -q
-        working-directory: code
+      - run: pytest -q tests
+
       - run: node --test
-        working-directory: code
+
